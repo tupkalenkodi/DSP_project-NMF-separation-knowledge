@@ -1,0 +1,183 @@
+[Warning: Directory access failure: /Users/dmytro/Documents/MATLAB] 
+
+---- S1 ----
+  1/50  AM Contra - Heart Peripheral
+  2/50  Al James - Schoolboy Facination
+  3/50  Angels In Amplifiers - I'm Alright
+  4/50  Arise - Run Run Run
+  5/50  BKS - Bulldozer
+  6/50  BKS - Too Much
+  7/50  Ben Carrigan - We'll Talk About It All Tonight
+  8/50  Bobby Nobody - Stitch Up
+  9/50  Buitraker - Revo X
+ 10/50  Carlos Gonzalez - A Place For Us
+ 11/50  Cristina Vane - So Easy
+ 12/50  Detsky Sad - Walkie Talkie
+ 13/50  Enda Reilly - Cur An Long Ag Seol
+ 14/50  Forkupines - Semantics
+ 15/50  Georgia Wonder - Siren
+ 16/50  Girls Under Glass - We Feel Alright
+ 17/50  Hollow Ground - Ill Fate
+ 18/50  James Elder & Mark M Thompson - The English Actor
+ 19/50  Juliet's Rescue - Heartbeats
+ 20/50  Little Chicago's Finest - My Own
+ 21/50  Louis Cressy Band - Good Time
+ 22/50  Lyndsey Ollard - Catching Up
+ 23/50  M.E.R.C. Music - Knockout
+ 24/50  Moosmusic - Big Dummy Shake
+ 25/50  Motor Tapes - Shore
+ 26/50  Mu - Too Bright
+ 27/50  Nerve 9 - Pray For The Rain
+ 28/50  PR - Happy Daze
+ 29/50  PR - Oh No
+ 30/50  Punkdisco - Oral Hygiene
+ 31/50  Raft Monk - Tiring
+ 32/50  Sambasevam Shanmugam - Kaathaadi
+ 33/50  Secretariat - Borderline
+ 34/50  Secretariat - Over The Top
+ 35/50  Side Effects Project - Sing With Me
+ 36/50  Signe Jakobsen - What Have You Done To Me
+ 37/50  Skelpolu - Resurrection
+ 38/50  Speak Softly - Broken Man
+ 39/50  Speak Softly - Like Horses
+ 40/50  The Doppler Shift - Atrophy
+ 41/50  The Easton Ellises (Baumi) - SDRNR
+ 42/50  The Easton Ellises - Falcon 69
+ 43/50  The Long Wait - Dark Horses
+ 44/50  The Mountaineering Club - Mallory
+ 45/50  The Sunshine Garcia Band - For I Am The Moon
+ 46/50  Timboz - Pony
+ 47/50  Tom McKenzie - Directions
+ 48/50  Triviul feat. The Fiend - Widow
+ 49/50  We Fell From The Sky - Not You
+ 50/50  Zeno - Signs
+                               SDR    SIR    SAR  ACC SDR     IT    SEC
+NMF              beta = 0     -3.0   10.2   -2.9      4.5  200.0    5.5
+NMF              beta = 0.5    4.5   13.7    5.0      7.9  200.0   11.7
+NMF              beta = 1      4.4   13.6    5.2      8.0  200.0    4.2
+NMF              beta = 2      3.9   12.6    4.4      7.4  200.0    4.2
+TIME 23.2 MIN | TOTAL 23.2 MIN
+
+---- S2 ----
+  1/50  AM Contra - Heart Peripheral
+  2/50  Al James - Schoolboy Facination
+  3/50  Angels In Amplifiers - I'm Alright
+  4/50  Arise - Run Run Run
+  5/50  BKS - Bulldozer
+  6/50  BKS - Too Much
+  7/50  Ben Carrigan - We'll Talk About It All Tonight
+  8/50  Bobby Nobody - Stitch Up
+  9/50  Buitraker - Revo X
+ 10/50  Carlos Gonzalez - A Place For Us
+ 11/50  Cristina Vane - So Easy
+ 12/50  Detsky Sad - Walkie Talkie
+ 13/50  Enda Reilly - Cur An Long Ag Seol
+ 14/50  Forkupines - Semantics
+ 15/50  Georgia Wonder - Siren
+ 16/50  Girls Under Glass - We Feel Alright
+ 17/50  Hollow Ground - Ill Fate
+ 18/50  James Elder & Mark M Thompson - The English Actor
+ 19/50  Juliet's Rescue - Heartbeats
+ 20/50  Little Chicago's Finest - My Own
+ 21/50  Louis Cressy Band - Good Time
+ 22/50  Lyndsey Ollard - Catching Up
+ 23/50  M.E.R.C. Music - Knockout
+ 24/50  Moosmusic - Big Dummy Shake
+ 25/50  Motor Tapes - Shore
+ 26/50  Mu - Too Bright
+ 27/50  Nerve 9 - Pray For The Rain
+ 28/50  PR - Happy Daze
+ 29/50  PR - Oh No
+ 30/50  Punkdisco - Oral Hygiene
+ 31/50  Raft Monk - Tiring
+ 32/50  Sambasevam Shanmugam - Kaathaadi
+ 33/50  Secretariat - Borderline
+ 34/50  Secretariat - Over The Top
+ 35/50  Side Effects Project - Sing With Me
+ 36/50  Signe Jakobsen - What Have You Done To Me
+ 37/50  Skelpolu - Resurrection
+ 38/50  Speak Softly - Broken Man
+ 39/50  Speak Softly - Like Horses
+ 40/50  The Doppler Shift - Atrophy
+ 41/50  The Easton Ellises (Baumi) - SDRNR
+ 42/50  The Easton Ellises - Falcon 69
+ 43/50  The Long Wait - Dark Horses
+ 44/50  The Mountaineering Club - Mallory
+ 45/50  The Sunshine Garcia Band - For I Am The Moon
+ 46/50  Timboz - Pony
+ 47/50  Tom McKenzie - Directions
+ 48/50  Triviul feat. The Fiend - Widow
+ 49/50  We Fell From The Sky - Not You
+ 50/50  Zeno - Signs
+                               SDR    SIR    SAR  ACC SDR     IT    SEC
+SUPERVISED       beta = 0      2.6    7.6    4.3      5.9   57.4    0.6
+SUPERVISED       beta = 0.5    2.6    6.2    4.6      6.3   73.6    2.9
+SUPERVISED       beta = 1      2.9   10.0    4.1      7.2   22.2    0.1
+SUPERVISED       beta = 2      2.7    9.2    3.7      7.1   25.9    0.1
+SEMI-SUPERVISED  beta = 0     -0.2    5.3    1.9      4.5  200.0    7.9
+SEMI-SUPERVISED  beta = 0.5   -0.2    7.0    0.7      4.8  200.0   11.5
+SEMI-SUPERVISED  beta = 1     -0.1    5.9    1.1      4.5  200.0    2.3
+SEMI-SUPERVISED  beta = 2     -1.1    5.3    0.0      4.5  200.0    2.1
+TIME 37.7 MIN | TOTAL 60.9 MIN
+
+---- S3 ----
+  1/50  AM Contra - Heart Peripheral
+  2/50  Al James - Schoolboy Facination
+  3/50  Angels In Amplifiers - I'm Alright
+  4/50  Arise - Run Run Run
+  5/50  BKS - Bulldozer
+  6/50  BKS - Too Much
+  7/50  Ben Carrigan - We'll Talk About It All Tonight
+  8/50  Bobby Nobody - Stitch Up
+  9/50  Buitraker - Revo X
+ 10/50  Carlos Gonzalez - A Place For Us
+ 11/50  Cristina Vane - So Easy
+ 12/50  Detsky Sad - Walkie Talkie
+ 13/50  Enda Reilly - Cur An Long Ag Seol
+ 14/50  Forkupines - Semantics
+ 15/50  Georgia Wonder - Siren
+ 16/50  Girls Under Glass - We Feel Alright
+ 17/50  Hollow Ground - Ill Fate
+ 18/50  James Elder & Mark M Thompson - The English Actor
+ 19/50  Juliet's Rescue - Heartbeats
+ 20/50  Little Chicago's Finest - My Own
+ 21/50  Louis Cressy Band - Good Time
+ 22/50  Lyndsey Ollard - Catching Up
+ 23/50  M.E.R.C. Music - Knockout
+ 24/50  Moosmusic - Big Dummy Shake
+ 25/50  Motor Tapes - Shore
+ 26/50  Mu - Too Bright
+ 27/50  Nerve 9 - Pray For The Rain
+ 28/50  PR - Happy Daze
+ 29/50  PR - Oh No
+ 30/50  Punkdisco - Oral Hygiene
+ 31/50  Raft Monk - Tiring
+ 32/50  Sambasevam Shanmugam - Kaathaadi
+ 33/50  Secretariat - Borderline
+ 34/50  Secretariat - Over The Top
+ 35/50  Side Effects Project - Sing With Me
+ 36/50  Signe Jakobsen - What Have You Done To Me
+ 37/50  Skelpolu - Resurrection
+ 38/50  Speak Softly - Broken Man
+ 39/50  Speak Softly - Like Horses
+ 40/50  The Doppler Shift - Atrophy
+ 41/50  The Easton Ellises (Baumi) - SDRNR
+ 42/50  The Easton Ellises - Falcon 69
+ 43/50  The Long Wait - Dark Horses
+ 44/50  The Mountaineering Club - Mallory
+ 45/50  The Sunshine Garcia Band - For I Am The Moon
+ 46/50  Timboz - Pony
+ 47/50  Tom McKenzie - Directions
+ 48/50  Triviul feat. The Fiend - Widow
+ 49/50  We Fell From The Sky - Not You
+ 50/50  Zeno - Signs
+                               SDR    SIR    SAR  ACC SDR     IT    SEC
+VIMM             beta = 0      0.7   18.3    0.9      6.5  371.6   25.6
+VIMM             beta = 0.5    1.2   11.1    1.7      6.4  264.3   36.7
+VIMM             beta = 1      0.3   11.2    0.6      5.8  309.4   15.0
+VIMM             beta = 2     -0.5   10.4   -0.0      5.6  371.0   18.1
+VUIMM            beta = 0      1.7   15.4    2.1      6.9  406.7   27.4
+VUIMM            beta = 0.5    1.8   10.5    2.3      6.5  389.2   53.6
+VUIMM            beta = 1      1.3    6.4    2.7      4.5  313.4   14.9
+VUIMM            beta = 2      0.1    2.9    3.1      2.1  259.5   12.4
+TIME 172.0 MIN | TOTAL 232.9 MIN
